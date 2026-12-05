@@ -1,4 +1,4 @@
-# Enemy Radar source (0.1.4)
+# Enemy Radar source (0.1.15)
 
 Enemy Radar is a Deep Rock Galactic mod with a circular 10-metre horizontal radar. Mod Hub exposes positioning, refresh rate, radar and marker size and opacity, friendly marks, and the border. Preferences persist in the EnemyRadarPreferences save slot.
 
@@ -33,3 +33,5 @@ Create an UnrealPak response file mapping the cooked FSD/AssetRegistry.bin to ..
 - radar.mjs is useful for checking the range cutoff and the yaw-relative projection without launching Unreal.
 
 Enemy Radar was inspired by the earlier EnemyRadar mod and developed with AI assistance. Obtain the template, Unreal Engine, game, and Mod Hub from their respective projects.
+
+Directional warnings follow nearby enemies around the crosshair. In Mod Hub, adjust intensity, maximum arc count, and arc style. The radar excludes Cave Leeches.
