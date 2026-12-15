@@ -6,8 +6,7 @@ public class EnemyRadarAuthoring : ModuleRules
     {
         PrivateDependencyModuleNames.AddRange(new string[]
         {
-            "Core", "CoreUObject", "Engine", "UnrealEd", "BlueprintGraph", "AssetRegistry", "UMG", "UMGEditor", "Slate", "SlateCore"
+            "Core", "CoreUObject", "Engine", "UnrealEd", "BlueprintGraph", "AssetRegistry", "UMG", "UMGEditor", "Slate", "SlateCore", "SlateNullRenderer"
         });
     }
 }
-
