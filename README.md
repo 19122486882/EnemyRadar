@@ -1,8 +1,9 @@
-# Enemy Radar source (0.1.34)
+# Enemy Radar source
+
+This repository tracks the editable local development source.
 
 Enemy Radar is a Deep Rock Galactic mod with a circular 10-metre horizontal radar. Mod Hub exposes positioning, refresh rate, radar and marker size and opacity, friendly marks, and the border. Preferences persist in the EnemyRadarPreferences save slot.
 
-This snapshot matches the asset inventory of the standard Enemy Radar 0.1.34 local build (not Enemy Radar Extended). It includes the Ctrl outline material and parameters, and the settings lifecycle changes for Mod Hub and Unified UI (UUI).
 
 This tree contains the editable Unreal Blueprint assets, the C++ editor commandlet that authored and modified their graphs, and a small JavaScript reference model for contact projection. The shipped game runs the cooked Blueprints. The C++ commandlet is an editor tool, and the JavaScript file is a reference model.
 
